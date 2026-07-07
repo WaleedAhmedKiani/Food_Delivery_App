@@ -14,6 +14,6 @@
 
 <p><strong>📡 Backend API:</strong><br>
   <a href="https://food-delivery-backend-8fbv.onrender.com" target="_blank">
-    https://food-delivery-backend-8fbv.onrender.com
+    https://food-delivery-backend-8fbv.onrender.com/ping
   </a>
 </p>
